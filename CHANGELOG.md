@@ -2,7 +2,9 @@
 
 0.4.3: host enumeration addendum for DSH 0.2.1-rc.3 (declaration-only bump; contract plane zero diff).
 
-## 0.4.10-rc.1 — 2026-12-27
+## 0.4.10 — 2026-12-27
+
+**正式版**：与 `0.4.10-rc.1` 同构建转正（代码一致，经 rc 通道验证）。
 
 - **DSH 0.4.0 适配（rc 预发布）**：`engines.dsh` 与 `@deepseek-ai/dsh-*` peer 上界抬到 `<0.5.0-0`；`scripts/hosts.mjs` 枚举/单源同步，README 各语 host 表重生成。纯声明面变更，无运行时行为变化。
 
